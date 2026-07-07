@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Almas Bagwan | Portfolio</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #22303f;
+  background: #f7f9fb;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header */
+.site-header {
+  background: linear-gradient(135deg, #123c5e, #1d5a8c);
+  color: #fff;
+  padding-top: 40px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 28px;
+}
+
+.profile-photo {
+  width: 96px;
+  height: 96px;
+  min-width: 96px;
+  border-radius: 50%;
+  background: #fff;
+  color: #123c5e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  border: 3px solid #ffffff55;
+}
+
+.header-text h1 {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.tagline {
+  font-size: 15px;
+  color: #d7e6f5;
+}
+
+.site-nav {
+  background: #0e2f4b;
+}
+
+.site-nav .container {
+  display: flex;
+  gap: 28px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.site-nav a {
+  color: #d7e6f5;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.site-nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Sections */
+.section {
+  padding: 56px 0;
+}
+
+.section.alt {
+  background: #eef3f8;
+}
+
+.section h2 {
+  font-size: 24px;
+  color: #123c5e;
+  margin-bottom: 18px;
+  border-left: 4px solid #1d5a8c;
+  padding-left: 12px;
+}
+
+.section p {
+  font-size: 15.5px;
+  max-width: 720px;
+}
+
+/* Education */
+.edu-item h3 {
+  font-size: 18px;
+  color: #17364f;
+  margin-bottom: 6px;
+}
+
+.edu-item p {
+  font-size: 15px;
+  color: #45566a;
+  margin-bottom: 2px;
+}
+
+/* Skills grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.skill-card {
+  background: #fff;
+  border: 1px solid #dbe4ec;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.skill-card h3 {
+  font-size: 15px;
+  color: #1d5a8c;
+  margin-bottom: 6px;
+}
+
+.skill-card p {
+  font-size: 14px;
+  color: #45566a;
+}
+
+/* Contact */
+.contact-list {
+  list-style: none;
+  font-size: 15.5px;
+}
+
+.contact-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #dbe4ec;
+}
+
+.contact-list a {
+  color: #1d5a8c;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  background: #0e2f4b;
+  color: #b9cee1;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .site-nav .container {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="profile-photo" aria-label="Profile photo placeholder">AB</div>
+      <div class="header-text">
+        <h1>Almas Bagwan</h1>
+        <p class="tagline">Frontend Web Developer &mdash; HTML • CSS • JavaScript • Bootstrap</p>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <div class="container">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>
+          Final-year B.E. student with a strong foundation in HTML5, CSS3, JavaScript (ES6+), and Bootstrap,
+          focused on building clean, responsive, and cross-browser-compatible web interfaces. Skilled in
+          semantic markup, mobile-first responsive layouts, and component-based UI development, with additional
+          hands-on experience in React.js and Tailwind CSS for production-grade deployments. A quick learner who
+          combines solid front-end fundamentals with a collaborative, detail-oriented approach to deliver polished
+          user experiences.
+        </p>
+      </div>
+    </section>
+
+    <section id="education" class="section alt">
+      <div class="container">
+        <h2>Education</h2>
+        <article class="edu-item">
+          <h3>B.E. in Electronics &amp; Telecommunication</h3>
+          <p>Imperial College of Engineering &amp; Research, Pune | Savitribai Phule Pune University</p>
+          <p>Pursuing, Expected 2026 &nbsp;|&nbsp; CGPA: 9.10</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Core Web</h3>
+            <p>HTML, CSS, JavaScript (ES6+), Bootstrap, Responsive &amp; Mobile-First Design</p>
+          </div>
+          <div class="skill-card">
+            <h3>Frontend</h3>
+            <p>React.js, Tailwind CSS, React Router, Component-Based Architecture</p>
+          </div>
+          <div class="skill-card">
+            <h3>UI / Design</h3>
+            <p>Figma, Canva, Cross-Browser Compatibility</p>
+          </div>
+          <div class="skill-card">
+            <h3>Backend</h3>
+            <p>Java, Spring Boot, Hibernate, REST APIs</p>
+          </div>
+          <div class="skill-card">
+            <h3>Database</h3>
+            <p>MySQL, SQL</p>
+          </div>
+          <div class="skill-card">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code, Eclipse, Docker, Vercel</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li><strong>Location:</strong> Pune, Maharashtra</li>
+          <li><strong>Phone:</strong> +91 7972699810</li>
+          <li><strong>Email:</strong> <a href="mailto:almaas2020bag@gmail.com">almaas2020bag@gmail.com</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/almas-bagwan" target="_blank" rel="noopener">linkedin.com/in/almas-bagwan</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/Almas-18" target="_blank" rel="noopener">github.com/Almas-18</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Almas Bagwan. Built with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
